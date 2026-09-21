@@ -9,7 +9,7 @@ import {
   FaCalendarCheck,
   FaPlaneDeparture,
   FaCogs,
-  FaPoll, // 🚀 Icon for Report Cards
+  FaPoll, //  Icon for Report Cards
 } from "react-icons/fa";
 import { useAuth } from "../../context/authContext";
 
@@ -71,7 +71,7 @@ const StudentSidebar = ({ isOpen, toggleSidebar }) => {
             <span>Grades & Results</span>
           </NavLink>
 
-          {/* 🚀 NEW: Compiled Semester Report Cards */}
+          {/*  NEW: Compiled Semester Report Cards */}
           <NavLink
             to={`/student-dashboard/report-cards/${user?._id}`}
             className={({ isActive }) =>
@@ -109,7 +109,7 @@ const StudentSidebar = ({ isOpen, toggleSidebar }) => {
 
           {/* Settings */}
           <NavLink
-            to="/student-dashboard/setting"
+            to="/student-dashboard/settings"
             className={({ isActive }) =>
               `${isActive ? "bg-teal-500" : "hover:bg-gray-700"} flex items-center space-x-4 py-2.5 px-4 rounded transition-colors`
             }
