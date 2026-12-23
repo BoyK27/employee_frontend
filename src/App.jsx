@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Base from "./components/Base";
 import Login from "./pages/login";
 import AdminDashboard from "./pages/AdminDashboard";
 import EmployeeDashboard from "./pages/EmployeeDashboard";
@@ -67,9 +68,9 @@ import Setting from "./components/EmployeeDashboard/Settings";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter useTransitions={false}>
       <Routes>
-        <Route path="/" element={<Navigate to="/admin-dashboard" />} />
+        <Route path="/" element={<Base />} />
         <Route path="/login" element={<Login />} />
 
         {/* --- ADMIN DASHBOARD ROUTES --- */}
